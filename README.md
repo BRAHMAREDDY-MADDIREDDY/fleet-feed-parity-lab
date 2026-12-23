@@ -1,5 +1,7 @@
 # Fleet Feed Parity Lab
 
+[![Python tests](https://github.com/BRAHMAREDDY-MADDIREDDY/fleet-feed-parity-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BRAHMAREDDY-MADDIREDDY/fleet-feed-parity-lab/actions/workflows/ci.yml)
+
 A small, reproducible **civil logistics data-quality** portfolio prototype that reconciles fictional daily vehicle aggregate feeds from a REST-style JSON response and CSV export. Unlike an asset/billing reconciliation, this project focuses on partner schema normalization, timezone boundaries, units and aggregate reporting.
 
 **Provenance:** This learning prototype was implemented with AI assistance for Brahma Reddy Maddireddy's practice portfolio. All aliases, dates and aggregates are fictional. No actual vehicles, people, GPS coordinates, location histories, tracking, live providers or employer data are used. It is not affiliated with any employer or a production monitoring system.
@@ -43,7 +45,7 @@ Default synthetic fixture: 8 JSON records and 6 CSV records, 7 distinct parseabl
 - V-002 daily distance differs by +10 km, so mismatch; V-005 has duplicate canonical key and is not compared; V-006 contains invalid data and is not compared.
 - V-008 raw record has an invalid timestamp; its canonical key cannot be established, so it appears in the issue log but not the comparison. The KPI denominator excludes it and the issue count separately exposes its existence. Do not equate 4 input issues with 4 distinct affected keys.
 
-All 14 tests passed locally on Python 3.12.16; deterministic export verified byte-for-byte. The supplied GitHub Actions workflow targets Python 3.11 and 3.12, but remote CI status must be verified after publication.
+All 14 tests passed locally on Python 3.12.16; deterministic export verified byte-for-byte. GitHub Actions passed on Python 3.11 and 3.12: [verified CI run](https://github.com/BRAHMAREDDY-MADDIREDDY/fleet-feed-parity-lab/actions/runs/51396060911).
 
 ## Limitations
 
