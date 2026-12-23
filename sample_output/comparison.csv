@@ -1,0 +1,8 @@
+vehicle_alias,day_utc,json_odometer_km,csv_odometer_km,json_daily_km,csv_daily_km,odometer_delta_km,daily_delta_km,status,reason
+V-001,2026-01-01,1609.344000,1609.340000,160.934400,160.930000,0.004000,0.004400,matched,within tolerance
+V-002,2026-01-01,2000.000000,2000.000000,120.000000,110.000000,0.000000,10.000000,mismatched,daily_distance
+V-003,2026-01-01,3000.000000,,150.000000,,,,missing_csv,key absent from CSV
+V-004,2026-01-01,,4000.000000,,130.000000,,,missing_json,key absent from JSON
+V-005,2026-01-01,,5000.000000,,50.000000,,,ambiguous,"duplicate key, not compared"
+V-006,2026-01-01,,6000.000000,,75.000000,,,invalid,"invalid metrics, not compared"
+V-007,2026-01-01,7000.000000,7000.000000,40.000000,40.000000,0.000000,0.000000,matched,within tolerance

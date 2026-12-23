@@ -1,0 +1,5 @@
+feed,record_number,vehicle_alias,day_utc,reason
+json,4,V-005,2026-01-01,duplicate canonical vehicle/day key
+json,5,V-005,2026-01-01,duplicate canonical vehicle/day key
+json,6,V-006,2026-01-01,metric must be finite and nonnegative
+json,8,,,"snapshot timestamp requires ISO 8601 date, time and offset"

@@ -1,0 +1,12 @@
+{
+  "observations": [
+    {"vehicle_alias":"V-001","snapshot_timestamp":"2026-01-02T00:30:00+02:00","metrics":{"odometer":1000,"daily_distance":100,"unit":"mi"}},
+    {"vehicle_alias":"V-002","snapshot_timestamp":"2026-01-01T22:00:00Z","metrics":{"odometer":2000,"daily_distance":120,"unit":"km"}},
+    {"vehicle_alias":"V-003","snapshot_timestamp":"2026-01-01T22:00:00Z","metrics":{"odometer":3000,"daily_distance":150,"unit":"km"}},
+    {"vehicle_alias":"V-005","snapshot_timestamp":"2026-01-01T22:00:00Z","metrics":{"odometer":5000,"daily_distance":50,"unit":"km"}},
+    {"vehicle_alias":"V-005","snapshot_timestamp":"2026-01-01T21:59:00Z","metrics":{"odometer":5000,"daily_distance":50,"unit":"km"}},
+    {"vehicle_alias":"V-006","snapshot_timestamp":"2026-01-01T22:00:00Z","metrics":{"odometer":6000,"daily_distance":-10,"unit":"km"}},
+    {"vehicle_alias":"V-007","snapshot_timestamp":"2026-01-01T22:00:00Z","metrics":{"odometer":7000,"daily_distance":40,"unit":"km"}},
+    {"vehicle_alias":"V-008","snapshot_timestamp":"2026-01-01T22:00:00","metrics":{"odometer":8000,"daily_distance":40,"unit":"km"}}
+  ]
+}
